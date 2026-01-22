@@ -30,6 +30,8 @@ Comprehensive lab exercises and projects covering core OS concepts:
   - xv6-riscv implementation
   - Kernel modifications
   - System call implementation
+- **Lab 6** - Online lecture
+  - Video: [Lab 6 Lecture](https://youtu.be/lQEpaMTdtVw?si=vKOEFaWRJB5yCaMi)
 
 #### Lab Assessments
 Lab assessment practice questions and materials:
