@@ -1,0 +1,21 @@
+IPC - Inter Process Communication
+IPC methods
+1. Pipes
+2. Shared Memory
+3. Message Passing
+
+Pipe
+-----------
+1. Uni-Directional
+2. Pipe establish between two process (P1 & P2) 
+3. one end is read end another one is write end.
+4. Write end can write only and read end can read only.
+5. fd[0] = read end, fd[1] = write end.
+6. Read = Receiver end, Send = Sender End
+7. int close() -> pipe close.
+8. pipe library -> #include <unistd.h>
+9. int pipe (int pipedes[2]); -> initialize pipe.
+
+Shared Memory
+-----------------
+

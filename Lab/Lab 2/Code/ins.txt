@@ -1,0 +1,4 @@
+chmod +x = execute permission
+
+
+start with this #!/bin/bash

@@ -1,0 +1,8 @@
+First open terminal
+type ls to see the list of directory
+type cd to change the directory
+type cat > "file name" to create a file 
+type cat "file name" to see the content in the file
+type gedit filename.c to create and open a c file
+after writing a c code save it and close it 
+type gcc -o read filename.c to compile
